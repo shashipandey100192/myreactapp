@@ -17,7 +17,7 @@ const xyz = ()=>{
         <div>Contact name of student: {name}</div>  
         <p>this is my users {user.name}</p>
         <h1 style={{backgroundColor:mycolor}}>heading one</h1>
-        <h1>this is value {a}</h1>
+        <h1 className='abc'>this is value {a}</h1>
         <input type='button' value="change" onClick={xyz}/>
     </Fragment>
   )

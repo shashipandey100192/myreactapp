@@ -1,5 +1,6 @@
 import React from 'react';
 import ReactDOM from 'react-dom/client';
+import "./pages/style.css";
 import Aboutpage from './pages/About';
 import { Xyz } from './pages/About';
 import Contact from './pages/Contact';

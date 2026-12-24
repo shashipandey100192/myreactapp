@@ -16,7 +16,7 @@ export default Aboutpage;
 
 function Xyz()
 {
-    return <h2>this is second heading</h2>
+    return <h2 className="abc">this is second heading</h2>
 }
 
 export {Xyz}
