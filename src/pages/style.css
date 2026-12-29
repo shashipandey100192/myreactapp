@@ -5,3 +5,9 @@
     color:green;
     padding:10px;
 }
+
+.c-text
+{
+    color:white;
+    background:linear-gradient(orange,blue,orange);
+}
