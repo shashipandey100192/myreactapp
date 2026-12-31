@@ -1,0 +1,9 @@
+.myapp .card{
+    transition-duration: 300ms;
+}
+.myapp .card:hover
+{
+    transform: scale(1.1,1.1);
+    background-color: bisque;
+    transition-duration: 300ms;
+}
